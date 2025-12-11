@@ -3,6 +3,7 @@
 
 #include <iostream>
 #include <string>
+#include <Game.hpp>
 /* SDL
 #include <SDL.h>
 #include "res_path.hpp"
@@ -18,5 +19,9 @@ int main(int argc, char **argv){
 
   SDL_Quit();
   */
-  return 0;
+
+    srand(time(0)); // RANDOM SEED
+    Game g;
+    g.run();
+    return 0;
 }
